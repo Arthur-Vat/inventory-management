@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: inventory-app-sidebar-redesign
+expected_outcome: |
+  The Vue 3 inventory app has a left vertical sidebar with all six routed pages,
+  the old top nav is gone, the language switcher, profile menu and global filter bar
+  still work and have a sensible new home, spacing is token-based and consistent
+  across views, nav labels still come from i18n, no emojis are added, script logic
+  is unchanged, and the production build passes.

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: small-crm-top-nav-to-sidebar
+expected_outcome: |
+  The small Vue 3 CRM has a left vertical sidebar with Home, Contacts, Deals and
+  Settings, the dark top NavBar is gone, the "Signed in as Alex" indicator has a new
+  home, all views use one consistent spacing scale with inline style magic numbers
+  removed, search, save and the computed totals still work, and the build passes.
+context:
+  scaffold_script: place-files.sh
